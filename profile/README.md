@@ -45,3 +45,4 @@ to a different client.
 - **Releases:** [JoDi-SDD releases](https://github.com/JoDi-SDD/JoDi-SDD/releases)
 - **What's planned:** [Roadmap](https://github.com/JoDi-SDD/JoDi-SDD/blob/main/ROADMAP.md)
 - **Questions and bugs:** [open an issue](https://github.com/JoDi-SDD/JoDi-SDD/issues)
+- **Building on the kit?** [File a kit request](https://github.com/JoDi-SDD/JoDi-SDD/issues/new?template=kit-request.yml)
