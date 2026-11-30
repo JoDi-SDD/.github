@@ -33,7 +33,7 @@ the agent can't skip and a board that shows what to do next.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/channels-dark.svg">
-  <img src="assets/channels-light.svg" alt="One core, many channels: the kit (skills, the jsdd CLI, templates, file formats) reaches Claude Code through the plugin, on your machine or in the cloud with jsdd-runtime, and any MCP client through the MCP server, in design." width="100%">
+  <img src="assets/channels-light.svg" alt="One core, many channels: the kit (skills, the jsdd CLI, templates, file formats) reaches Claude Code through the plugin, on your machine or in the cloud through the cloud runtime (early), and any MCP client through the MCP server, in design." width="100%">
 </picture>
 
 The rules live in one place, the kit. Each channel delivers the same specs and the same checks
