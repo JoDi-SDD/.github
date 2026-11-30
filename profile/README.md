@@ -22,6 +22,13 @@ the agent can't skip and a board that shows what to do next.
   </picture>
 </a>
 
+<a href="https://github.com/JoDi-SDD/jsdd-runtime">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-runtime-dark.svg">
+    <img src="assets/card-runtime-light.svg" alt="JoDi-SDD runtime: builds drafted specs in the cloud and opens a pull request. Early, not released yet." width="100%">
+  </picture>
+</a>
+
 ### One core, many channels
 
 <picture>
